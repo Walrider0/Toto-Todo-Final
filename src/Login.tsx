@@ -68,7 +68,7 @@ const Login = () => {
                     <input 
                     type="email"
                     placeholder='Email'
-                    className='w-full text-white py-2 mb-4 bg-tranparent border-b border-gray-500 focus:outline'
+                    className="w-full bg-transparent text-white py-2 mb-4 border-b-2 border-gray-600 placeholder-gray-500 outline-none transition-all duration-200 hover:border-gray-400 focus:border-indigo-500"
                     value={email}
                     onChange={(e) => setEmail(e.target.value)}
                         />
@@ -76,7 +76,7 @@ const Login = () => {
                     <input 
                     type="password"
                     placeholder='Password'
-                    className='w-full text-white py-2 mb-4 bg-tranparent border-b border-gray-500 focus:outline'
+                    className="w-full bg-transparent text-white py-2 mb-4 border-b-2 border-gray-600 placeholder-gray-500 outline-none transition-all duration-200 hover:border-gray-400 focus:border-indigo-500"
                     value={password}
                     onChange={(e) => setPassword(e.target.value)} 
                         />
@@ -95,6 +95,19 @@ const Login = () => {
                 {/*To display error */}
                 {error && <div className='text-red-500 mb-4'>{error}</div>}
 
+                {/* Divider */}
+                <div className='w-full flex items-center justify-center relative py-4'>
+                    <div className='w-full h-[1px] bg-gray-500'></div>
+                    <p className='text-lg absolute text-gray-500 bg-[#1a1a1a] px-2'>OR</p>
+                </div>
+
+                {/* Login with Google button */}
+                <button
+                className='w-full bg-white text-blank font-semibold rounded-md p-4 text-center flex items-center'
+                onClick={signInWithGoogle}
+                disabled={authing}>
+                    Log in with Google
+                </button>
 
             </div>
         </div>

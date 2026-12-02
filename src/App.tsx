@@ -1,8 +1,12 @@
+import { Routes, Route } from "react-router-dom";
+import Login from "./Login.tsx";
 
 function App() {
 
   return (
-    <h1>Helo, World !</h1> 
+    <Routes>
+      <Route path="/login" element={<Login />} />
+    </Routes>
   )
 }
 
